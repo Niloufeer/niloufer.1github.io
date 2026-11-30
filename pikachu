@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>My pokemon</title>
+    <style>
+        body {love pikachu}
+            background-color: #1e90ff; /* Blue background */
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 0;
+            color: white;
+            text-align: center;
+        }
+
+        header {about me} 
+            padding: 20px;
+            font-size: 2rem;
+            font-weight: bold;
+            sub title: <welcome to my page about video game characters>
+            
+        }
+
+        .content {my favorite character in order}
+                 {pikachu}
+                 {link}
+                 {kirby}
+            padding: 40px;
+    </style>
+</head>
+<body>
+content {for more info about games or charchters follow the following links}
+body {gamespot.com, https://www.pokemon.com/us}
+</html>
+ .image-placeholder {https://tdsb.elearningontario.ca/d2l/le/news/widget/29539022/FileProvider?newsId=23352356&fileId=411354438}
+            width: 300px;
+            height: 300px;
+            background-color: rgba(auto);
+            border: 2px dashed white;
+            margin: 20px auto;
+            display: flex;
+            align-items: top;
+            justify-content: top left;
+            font-size: 2rem;
+ .image-placeholder {https://tdsb.elearningontario.ca/d2l/le/news/widget/29539022/FileProvider?newsId=23352356&fileId=4113544389}
+            width: 300px;
+            height: 200px;
+            background-color: rgba(auto);
+            border: 2px dashed white;
+            margin: 20px auto;
+            display: flex;
+            align-items: top;
+            justify-content: topp right;
+            font-size: 1rem;
